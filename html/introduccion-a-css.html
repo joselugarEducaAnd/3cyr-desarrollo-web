@@ -59,12 +59,13 @@
 </div>
 
 <h2>Tres formas de añadir CSS</h2>
+<p>El CSS se puede escribir en tres sitios. La tabla los compara: dónde se escribe (columna «Cómo») y cuándo conviene cada uno. Hoy usarás el segundo.</p>
 <table class="tabla-datos">
   <thead><tr><th>Forma</th><th>Cómo</th><th>Cuándo</th></tr></thead>
   <tbody>
     <tr><td>En una etiqueta</td><td>Atributo <code>style</code> dentro de la etiqueta.</td><td>Para un retoque puntual.</td></tr>
     <tr><td>En la página</td><td>Etiqueta <code>&lt;style&gt;</code> dentro del <code>&lt;head&gt;</code>.</td><td>Para dar estilo a toda una página. <strong>Es la que usaremos hoy.</strong></td></tr>
-    <tr><td>En un archivo aparte</td><td>Archivo <code>.css</code> enlazado.</td><td>Para todo un sitio de varias páginas (lo verás en la S6).</td></tr>
+    <tr><td>En un archivo aparte</td><td>Archivo <code>.css</code> enlazado.</td><td>Para todo un sitio de varias páginas (lo verás en la próxima sesión).</td></tr>
   </tbody>
 </table>
 
@@ -75,7 +76,8 @@
   color: #453f93;          /* color del texto */
   text-align: center;      /* centrado */
 }</code></pre>
-<p>Cada propiedad termina en punto y coma <code>;</code>. Lo que va entre <code>/* ... */</code> es un comentario y no afecta.</p>
+<p>Entre la propiedad y su valor van dos puntos <code>:</code>, y cada propiedad termina en punto y coma <code>;</code>. Lo que va entre <code>/* ... */</code> es un comentario y no afecta.</p>
+<p>El selector más sencillo es el nombre de una etiqueta, sin <code>&lt;</code> ni <code>&gt;</code>: <code>h1</code> da estilo a todos los títulos principales, <code>h2</code> a los apartados, <code>p</code> a todos los párrafos y <code>body</code> a la página entera. Por eso el ejemplo de arriba pone morados y centrados <strong>todos</strong> los <code>&lt;h1&gt;</code> de la página.</p>
 </div>
 
 <h2>Poner CSS en tu página</h2>
@@ -95,6 +97,7 @@
 </div>
 
 <h2>Propiedades básicas para empezar</h2>
+<p>La tabla recoge las cinco propiedades que necesitas para la tarea: qué cambia cada una y un valor de ejemplo que puedes copiar. En <code>font-family</code> se ponen varias letras separadas por comas: si el ordenador no tiene la primera (<code>Arial</code>), usa la siguiente; <code>sans-serif</code> quiere decir «cualquier letra sin remates».</p>
 <table class="tabla-datos">
   <thead><tr><th>Propiedad</th><th>Qué cambia</th><th>Ejemplo de valor</th></tr></thead>
   <tbody>
@@ -105,10 +108,8 @@
     <tr><td><code>text-align</code></td><td>Alineación del texto.</td><td><code>center</code>, <code>left</code></td></tr>
   </tbody>
 </table>
-<div class="bloque bloque-formula">
-  <p class="bloque-titulo">Sobre los colores</p>
-  <p>Un color puede escribirse con su <strong>nombre</strong> en inglés (<code>red</code>, <code>blue</code>, <code>orange</code>) o con su <strong>código hexadecimal</strong> <code>#RRGGBB</code> (por ejemplo, el morado del instituto es <code>#453f93</code>).</p>
-</div>
+<h2>Cómo se escribe un color</h2>
+<p>Un color puede escribirse con su <strong>nombre</strong> en inglés (<code>red</code>, <code>blue</code>, <code>orange</code>…), pero hay pocos nombres. Para elegir cualquier tono se usa su <strong>código hexadecimal</strong>: una almohadilla y seis cifras, <code>#RRGGBB</code>. Las dos primeras dicen cuánto <strong>rojo</strong> lleva el color; las dos siguientes, cuánto <strong>verde</strong>, y las dos últimas, cuánto <strong>azul</strong>. Cada pareja va de <code>00</code> (nada) a <code>ff</code> (todo), y se escribe con las cifras del 0 al 9 y las letras de la a a la f. Por ejemplo, <code>#ff0000</code> es rojo puro, y el morado del instituto es <code>#453f93</code>. No hace falta calcularlo: copia el código de un editor de paletas de colores, como los de «Estructura de una página y herramientas».</p>
 
 <div class="bloque bloque-actividad">
   <p class="bloque-titulo">Tarea S5 · Da estilo a tu página</p>

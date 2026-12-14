@@ -56,7 +56,7 @@
 <style>.exe-content{--chrome:#3d6694;--chrome-osc:#294d75;--chrome-tinte:#eff3f8;--chrome-linea:#c8d6e4;}</style>
 <div class="bloque bloque-teoria">
   <p class="bloque-titulo">¿Qué pasa cuando escribes una dirección?</p>
-  <p>Cuando escribes una dirección como <code>www.wikipedia.org</code> y pulsas Intro, ocurre algo parecido a pedir un libro en una biblioteca enorme: tu ordenador <strong>pide</strong> la página y otro ordenador, muy lejos, se la <strong>envía</strong>. Todas esas páginas forman la <strong>World Wide Web (WWW)</strong>: la telaraña mundial de documentos enlazados entre sí a la que accedes con un navegador.</p>
+  <p>Cuando escribes una dirección como <code>www.wikipedia.org</code> y pulsas Intro, ocurre algo parecido a pedir un libro en una biblioteca enorme: tu ordenador <strong>pide</strong> la página y otro ordenador, muy lejos, se la <strong>envía</strong>. Una <strong>página web</strong> es un documento que ves en el navegador: puede tener texto, imágenes, vídeos y <strong>enlaces</strong> que te llevan a otras páginas. Todas esas páginas forman la <strong>World Wide Web (WWW)</strong>: la telaraña mundial de documentos enlazados entre sí a la que accedes con un navegador.</p>
 </div>
 
 <h2>Los dos protagonistas: navegador y servidor</h2>
@@ -102,7 +102,7 @@
 <p>Esas reglas para pedir y enviar páginas se llaman <strong>HTTP</strong> (o <strong>HTTPS</strong>, la versión segura). Por eso las direcciones empiezan por <code>https://</code>.</p>
 <div class="bloque bloque-nota">
   <p class="bloque-titulo">¿Por qué un servidor y no un ordenador cualquiera?</p>
-  <p>Porque a una página famosa la visitan miles de personas a la vez. Un servidor está preparado para estar encendido las 24 horas y atender muchísimas peticiones sin bloquearse. Las webs con mucho tráfico se copian en <strong>varios</strong> servidores que se reparten el trabajo.</p>
+  <p>Porque a una página famosa la visitan miles de personas a la vez. Un servidor está preparado para estar encendido las 24 horas y atender muchísimas peticiones sin bloquearse. Las webs con mucho tráfico (muchas visitas a la vez) se copian en <strong>varios</strong> servidores que se reparten el trabajo.</p>
 </div>
 
 <h2>No solo hay servidores web</h2>
@@ -118,6 +118,12 @@
 </table>
 
 <h2>Las partes de una dirección (URL)</h2>
+<p>La dirección de una página se llama <strong>URL</strong>. Se lee de izquierda a derecha y tiene tres partes. Fíjate en la del dibujo, <code>https://es.wikipedia.org/wiki/Internet</code>:</p>
+<ul>
+  <li>El <strong>protocolo</strong> (<code>https://</code>) dice con qué reglas se pide la página: las de HTTPS, la versión segura.</li>
+  <li>El <strong>dominio</strong> (<code>es.wikipedia.org</code>) es el nombre del sitio web, como el nombre de un edificio.</li>
+  <li>La <strong>ruta</strong> (<code>/wiki/Internet</code>) dice qué página concreta de ese sitio quieres, como el piso y la puerta. Va después del dominio y empieza por <code>/</code>. Si una dirección no tiene ruta, te lleva a la portada del sitio.</li>
+</ul>
 <figure>
 <svg viewBox="0 0 640 170" role="img" aria-label="Partes de una URL: protocolo, dominio y ruta" xmlns="http://www.w3.org/2000/svg">
   <title>Partes de una URL</title>
@@ -141,7 +147,7 @@
 </figure>
 
 <h2>Mira una página por dentro</h2>
-<p>Todas las páginas están escritas con un lenguaje llamado <strong>HTML</strong> (lo aprenderás a partir de la próxima sesión). Puedes verlo tú mismo:</p>
+<p>Todas las páginas están escritas con un lenguaje llamado <strong>HTML</strong> (lo aprenderás en esta unidad). Puedes verlo tú mismo:</p>
 <div class="bloque bloque-resuelto">
   <p class="bloque-titulo">Inspeccionar una página real</p>
   <ol>
@@ -159,7 +165,7 @@
     <li>¿Qué es una página web y qué es la <strong>WWW</strong>?</li>
     <li>¿Qué diferencia hay entre un <strong>navegador</strong> y un <strong>servidor</strong> web? ¿Por qué las páginas se guardan en servidores?</li>
     <li>Copia la URL de una página que uses mucho e identifica sus partes: <em>protocolo</em>, <em>dominio</em> y <em>ruta</em>.</li>
-    <li><strong>Inspecciona</strong> una página real (clic derecho → Inspeccionar). Haz una captura del panel de código y pégala en el documento con una frase de lo que te haya llamado la atención.</li>
+    <li><strong>Inspecciona</strong> una página real (clic derecho → Inspeccionar). Haz una captura del panel de código (tecla <strong>Impr Pant</strong>: la captura se guarda en el Escritorio), pégala en el documento (<em>Insertar → Imagen → Subir desde el ordenador</em>) y escribe una frase de lo que te haya llamado la atención.</li>
   </ol>
   <div class="bloque bloque-nota">
     <p class="bloque-titulo">Ampliación (opcional)</p>

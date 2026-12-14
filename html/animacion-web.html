@@ -59,6 +59,7 @@
 </div>
 
 <h2>Formatos de animación en la web</h2>
+<p>Hay dos familias de animaciones. Unas son <strong>archivos</strong> que metes en tu página igual que una foto: un GIF, un SVG o un vídeo. Pesan, y si no los has hecho tú tienen dueño, así que llevan su atribución. Las otras son <strong>reglas de CSS</strong> que mueven algo que ya está en tu página, como un título o una imagen: esas las escribes tú. A cada una de estas formas de poner movimiento la llamamos <strong>formato</strong> de animación. La tabla compara los cinco: qué es cada uno y cómo se pone en la página. En tu presentación tendrás que decir cuál has usado y otro que podrías haber usado.</p>
 <table class="tabla-datos">
   <thead><tr><th>Formato</th><th>Qué es</th><th>Cómo se pone</th></tr></thead>
   <tbody>
@@ -110,12 +111,14 @@
 <p><strong>¿No cambia de color?</strong> Si ese elemento ya tiene un <code>id</code> con color (por ejemplo <code>#portada</code>), el <code>id</code> manda. Escribe la regla con el id: <code>#portada:hover { … }</code>.</p>
 </div>
 
+<p>Esta tabla es un pequeño diccionario del código de esta página: la primera fila es de la transición que acabas de ver, y las demás, de las animaciones de más abajo y del laboratorio. Vuelve a ella cuando leas su código.</p>
 <table class="tabla-datos">
   <thead><tr><th>Escribes</th><th>Significa</th></tr></thead>
   <tbody>
     <tr><td><code>all 0.4s</code></td><td>todos los cambios duran 0,4 segundos</td></tr>
     <tr><td><code>transform: scale(1.1)</code></td><td>1,1 veces más grande</td></tr>
-    <tr><td><code>translateX(-100px)</code></td><td>100 píxeles a la izquierda</td></tr>
+    <tr><td><code>transform: translateX(-100px)</code></td><td>100 píxeles a la izquierda</td></tr>
+    <tr><td><code>transform: rotate(360deg)</code></td><td>una vuelta entera (360 grados)</td></tr>
     <tr><td><code>opacity: 0</code> / <code>opacity: 1</code></td><td>invisible / visible</td></tr>
     <tr><td><code>from</code> / <code>to</code></td><td>al empezar / al terminar</td></tr>
     <tr><td><code>0%</code> / <code>50%</code> / <code>100%</code></td><td>al empezar / a la mitad / al terminar</td></tr>
@@ -125,6 +128,7 @@
 
 <h2>Extensión: una animación que se mueve sola</h2>
 <p>Con <code>@keyframes</code> defines un movimiento y con <code>animation</code> se lo aplicas a un elemento. Se repite solo, sin tocar nada.</p>
+<p>En <code>@keyframes</code> le pones un nombre al movimiento (en el ejemplo, <code>latido</code>) y dices cómo está el elemento en cada momento: al empezar (<code>0%</code>), a la mitad (<code>50%</code>) y al terminar (<code>100%</code>). Después, <code>animation</code> dice qué movimiento usar, cuánto dura cada vuelta y si se repite: <code>animation: latido 1.5s infinite;</code> quiere decir «usa <code>latido</code>, 1,5 segundos por vuelta, sin parar».</p>
 <div class="bloque bloque-resuelto">
   <p class="bloque-titulo">Algo que «late» (cópialo en tu CSS)</p>
 <pre><code>@keyframes latido {
@@ -181,7 +185,7 @@
 
 <div class="bloque bloque-formula">
   <p class="bloque-titulo">Al final de esta clase: cuestionario</p>
-  <p>Cuando subas <code>s7.html</code> y <code>estilos.css</code>, harás un <strong>cuestionario en Google Forms</strong> (unos 20 minutos, sin libro ni apuntes) sobre todo lo visto en la unidad: cómo funciona la web (navegador, servidor, tipos de servidor y partes de una URL), la estructura de una página, los <strong>formatos</strong> y <strong>herramientas</strong> de animación de esta página y cómo encontrar fallos típicos en tu código.</p>
+  <p>Cuando subas <code>s7.html</code> y <code>estilos.css</code>, harás un <strong>cuestionario en Google Forms</strong> (unos 20 minutos, sin libro ni apuntes) sobre todo lo visto en la unidad: cómo funciona la web (navegador, servidor, tipos de servidor y partes de una URL), la estructura de una página (sus partes y su esqueleto), el atributo <code>alt</code> de las imágenes, los <strong>formatos</strong> y <strong>herramientas</strong> de animación de esta página y cómo encontrar fallos típicos en tu código.</p>
   <p>Cada acierto suma 1 punto y cada fallo resta 1/3: si no sabes una pregunta, déjala en blanco. Si no terminas tu animación antes, la acabas en la siguiente clase al montar tu página final.</p>
 </div>
 
