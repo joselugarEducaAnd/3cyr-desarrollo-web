@@ -60,12 +60,13 @@
 
 <h2>Formatos de animación en la web</h2>
 <p>Hay dos familias de animaciones. Unas son <strong>archivos</strong> que metes en tu página igual que una foto: un GIF, un SVG o un vídeo. Pesan, y si no los has hecho tú tienen dueño, así que llevan su atribución. Las otras son <strong>reglas de CSS</strong> que mueven algo que ya está en tu página, como un título o una imagen: esas las escribes tú. A cada una de estas formas de poner movimiento la llamamos <strong>formato</strong> de animación. La tabla compara los cinco: qué es cada uno y cómo se pone en la página. En tu presentación tendrás que decir cuál has usado y otro que podrías haber usado.</p>
+<p>En tu web, la animación que cuenta tiene que ser de <strong>CSS</strong>: una transición o una animación con <code>@keyframes</code>. Un GIF, un SVG o un vídeo pueden ir como imagen, pero no cuentan como animación.</p>
 <table class="tabla-datos">
   <thead><tr><th>Formato</th><th>Qué es</th><th>Cómo se pone</th></tr></thead>
   <tbody>
     <tr><td><strong>GIF animado</strong></td><td>Una imagen que se mueve sola en bucle (como los memes). Pesa bastante.</td><td>Con <code>&lt;img&gt;</code>, igual que una foto.</td></tr>
     <tr><td><strong>SVG animado</strong></td><td>Un dibujo hecho con código (líneas, formas) que puede moverse. Se ve nítido a cualquier tamaño.</td><td>Con <code>&lt;img&gt;</code> o pegando el código SVG.</td></tr>
-    <tr><td><strong>Vídeo</strong></td><td>Un vídeo incrustado en la página, con controles de reproducción. En tu web no cuenta como animación.</td><td>Con <code>&lt;video&gt;</code>.</td></tr>
+    <tr><td><strong>Vídeo</strong></td><td>Un vídeo incrustado en la página, con controles de reproducción.</td><td>Con <code>&lt;video&gt;</code>.</td></tr>
     <tr><td><strong>Transición CSS</strong></td><td>Un cambio <em>suave</em> al pasar el ratón. La más fácil y la que vas a usar.</td><td>Con <code>transition</code> y <code>:hover</code>.</td></tr>
     <tr><td><strong>Animación CSS</strong></td><td>Un movimiento que se repite solo, sin tocar nada.</td><td>Con <code>@keyframes</code> y <code>animation</code>.</td></tr>
   </tbody>
@@ -74,7 +75,7 @@
   <p class="bloque-titulo">Poner un GIF animado (cópialo)</p>
 <pre><code>&lt;img src=&quot;pega-aquí-la-dirección-del-GIF&quot; alt=&quot;Balón botando&quot;&gt;
 &lt;p&gt;«Balón» de Ana Ruiz, CC BY, &lt;a href=&quot;pega-aquí-el-enlace-de-Openverse&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ver original&lt;/a&gt;&lt;/p&gt;</code></pre>
-<p>Para la dirección: en Openverse abre el GIF, haz clic derecho sobre él → <strong>«Copiar dirección de la imagen»</strong> y pégala entre las comillas. Mejor <strong>no lo descargues</strong>: si lo guardas en tu ordenador, tendrás que subirlo también a Classroom o se verá roto. Un GIF también tiene dueño: debajo, su atribución con los cuatro datos, como en la S4.</p>
+<p>Para la dirección: en Openverse abre el GIF, haz clic derecho sobre él → <strong>«Copiar dirección de la imagen»</strong> y pégala entre las comillas. Mejor <strong>no lo descargues</strong>: si lo guardas en tu ordenador, tendrás que subirlo también a Classroom o se verá roto. Un GIF también tiene dueño: debajo, su atribución con los cuatro datos, como en la S4. En tu web va como una imagen más: no cuenta como animación.</p>
 </div>
 
 <h2>Herramientas útiles (web, sin instalar ni cuenta)</h2>
@@ -176,7 +177,7 @@
   <p>Abre tu <code>s6.html</code> y tu <code>estilos.css</code> (si no están en este ordenador, descárgalos de tu entrega de la S6 en Classroom) e incorpora <strong>al menos una animación</strong>. Puedes elegir:</p>
   <ul>
     <li><strong>Mínimo común:</strong> una <strong>transición</strong> con <code>:hover</code> (un título o una imagen que cambie de color o tamaño al pasar el ratón).</li>
-    <li><strong>Extensión:</strong> una <strong>animación</strong> con <code>@keyframes</code> que se mueva sola, o un <strong>GIF</strong> animado de Openverse con su atribución.</li>
+    <li><strong>Extensión:</strong> una <strong>animación</strong> con <code>@keyframes</code> que se mueva sola.</li>
   </ul>
   <p><strong>Para la nota más alta:</strong> cambia al menos un valor del ejemplo (color, tamaño, duración o efecto): copiarlo tal cual cuenta menos. Y prepárate para decir qué <strong>formato</strong> de animación has usado y otro que podrías haber usado.</p>
   <p>Esta tarea ya forma parte de tu <strong>página personal final</strong>. Guarda la página con el nombre <code>s7.html</code> y sube <strong>los dos archivos</strong>, <code>s7.html</code> y <code>estilos.css</code>, a la tarea <strong>«Web propia»</strong> de Classroom (no a la de las prácticas). Si tu CSS sigue dentro de <code>&lt;style&gt;</code>, sube solo <code>s7.html</code>.</p>
