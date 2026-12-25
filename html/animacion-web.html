@@ -58,6 +58,16 @@
   <p>Una animación hace tu página más viva y llamativa. Hay varias formas de conseguir movimiento en la web; vamos a ver los <strong>formatos</strong> y las <strong>herramientas</strong>, y luego harás tu propia animación con CSS. Tu web final debe llevar <strong>al menos una animación</strong>.</p>
 </div>
 
+<div class="bloque bloque-formula">
+  <p class="bloque-titulo">Qué vas a hacer hoy</p>
+  <p>Tres cosas, en este orden:</p>
+  <ol>
+    <li><strong>Conocer los cinco formatos de animación</strong>. Entran en el cuestionario.</li>
+    <li><strong>Poner una animación en tu página y subirla</strong>. Cuenta para la nota de tu web. Empieza por la transición; si te sale y te sobra tiempo, prueba <code>@keyframes</code>.</li>
+    <li><strong>Hacer el cuestionario</strong>, al final (15 minutos). Cuenta para la nota.</li>
+  </ol>
+</div>
+
 <h2>Formatos de animación en la web</h2>
 <p>Hay dos familias de animaciones. Unas son <strong>archivos</strong> que metes en tu página igual que una foto: un GIF, un SVG o un vídeo. Pesan, y si no los has hecho tú tienen dueño, así que llevan su atribución. Las otras son <strong>reglas de CSS</strong> que mueven algo que ya está en tu página, como un título o una imagen: esas las escribes tú. A cada una de estas formas de poner movimiento la llamamos <strong>formato</strong> de animación. La tabla compara los cinco: qué es cada uno y cómo se pone en la página. En tu presentación tendrás que decir cuál has usado y otro que podrías haber usado.</p>
 <p>En tu web, la animación que cuenta tiene que ser de <strong>CSS</strong>: una transición o una animación con <code>@keyframes</code>. Un GIF, un SVG o un vídeo pueden ir como imagen, pero no cuentan como animación.</p>
@@ -74,8 +84,9 @@
 <div class="bloque bloque-resuelto">
   <p class="bloque-titulo">Poner un GIF animado (cópialo)</p>
 <pre><code>&lt;img src=&quot;pega-aquí-la-dirección-del-GIF&quot; alt=&quot;Balón botando&quot;&gt;
-&lt;p&gt;«Balón» de Ana Ruiz, CC BY, &lt;a href=&quot;pega-aquí-el-enlace-de-Openverse&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ver original&lt;/a&gt;&lt;/p&gt;</code></pre>
-<p>Para la dirección: en Openverse abre el GIF, haz clic derecho sobre él → <strong>«Copiar dirección de la imagen»</strong> y pégala entre las comillas. Mejor <strong>no lo descargues</strong>: si lo guardas en tu ordenador, tendrás que subirlo también a Classroom o se verá roto. Un GIF también tiene dueño: debajo, su atribución con los cuatro datos, como en la S4. En tu web va como una imagen más: no cuenta como animación.</p>
+&lt;p&gt;«Balón» de Ana Ruiz, CC BY, &lt;a href=&quot;pega-aquí-el-enlace-de-Openverse&quot;
+   target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ver original&lt;/a&gt;&lt;/p&gt;</code></pre>
+<p>Para la dirección: en Openverse abre el GIF, haz clic derecho sobre él → <strong>«Copiar dirección de la imagen»</strong> y pégala entre las comillas. Mejor <strong>no lo descargues</strong>: si lo guardas en tu ordenador, tendrás que subirlo también a Moodle o se verá roto. Un GIF también tiene dueño: debajo, su atribución con los cuatro datos, como en la S4.</p>
 </div>
 
 <h2>Herramientas útiles (web, sin instalar ni cuenta)</h2>
@@ -94,7 +105,7 @@
   <p>En <code>estilos.css</code> nunca van las etiquetas <code>&lt;style&gt;</code> ni <code>&lt;/style&gt;</code>: si las pegas, el navegador se salta la primera regla sin avisar. Y recuerda que el editor online <strong>no ve</strong> tu <code>estilos.css</code>: hoy trabaja con <strong>Pluma + F5</strong>.</p>
 </div>
 
-<h2>Mínimo común: una transición al pasar el ratón</h2>
+<h2>Lo que hacemos todos: una transición al pasar el ratón</h2>
 <p>Con dos reglas de CSS puedes hacer que algo cambie <strong>suavemente</strong> cuando el ratón pasa por encima. La palabra clave <code>:hover</code> significa «cuando el ratón está encima».</p>
 <div class="bloque bloque-resuelto">
   <p class="bloque-titulo">Un título que crece y cambia de color (cópialo en dos sitios)</p>
@@ -127,7 +138,19 @@
   </tbody>
 </table>
 
-<h2>Extensión: una animación que se mueve sola</h2>
+<div class="bloque bloque-actividad">
+  <p class="bloque-titulo">Tarea S7 · Mi página se mueve</p>
+  <p>Descarga de tu entrega de la S6 en Moodle tu <code>s6.html</code> y tu <code>estilos.css</code>, si lo tienes; ábrelos con Pluma e incorpora <strong>al menos una animación</strong>. Puedes elegir:</p>
+  <ul>
+    <li><strong>Lo que hacemos todos:</strong> una <strong>transición</strong> con <code>:hover</code> (un título o una imagen que cambie de color o tamaño al pasar el ratón).</li>
+    <li><strong>Si te sobra tiempo:</strong> una <strong>animación</strong> con <code>@keyframes</code> que se mueva sola. La tienes explicada más abajo.</li>
+  </ul>
+  <p>Con cualquiera de las dos puedes llegar a la nota más alta, si <strong>cambias al menos un valor del ejemplo</strong> (color, tamaño, duración o efecto): copiarlo tal cual cuenta menos. Y prepárate para decir qué <strong>formato</strong> de animación has usado y otro que podrías haber usado.</p>
+  <p>Esta tarea ya forma parte de tu <strong>página personal final</strong>. Guarda la página con el nombre <code>s7.html</code> y sube hoy <strong>los dos archivos</strong>, <code>s7.html</code> y <code>estilos.css</code>, a la tarea <strong>«Mi web con animación»</strong> de Moodle (no a la de las prácticas). Si tu CSS sigue dentro de <code>&lt;style&gt;</code>, sube solo <code>s7.html</code>.</p>
+  <p><strong>Nombres de los archivos:</strong> <code>s7.html</code> y <code>estilos.css</code></p>
+</div>
+
+<h2>Si te sobra tiempo: una animación que se mueve sola</h2>
 <p>Con <code>@keyframes</code> defines un movimiento y con <code>animation</code> se lo aplicas a un elemento. Se repite solo, sin tocar nada.</p>
 <p>En <code>@keyframes</code> le pones un nombre al movimiento (en el ejemplo, <code>latido</code>) y dices cómo está el elemento en cada momento: al empezar (<code>0%</code>), a la mitad (<code>50%</code>) y al terminar (<code>100%</code>). Después, <code>animation</code> dice qué movimiento usar, cuánto dura cada vuelta y si se repite: <code>animation: latido 1.5s infinite;</code> quiere decir «usa <code>latido</code>, 1,5 segundos por vuelta, sin parar».</p>
 <div class="bloque bloque-resuelto">
@@ -169,25 +192,18 @@
 
 <div class="bloque bloque-nota">
   <p class="bloque-titulo">¿Faltaste a la S6?</p>
-  <p>Parte de tu <code>s5.html</code> (si no está en este ordenador, descárgalo de tu entrega de la S5 en Classroom). Añade una clase y un id como en la S6 y pon tu animación dentro de tu <code>&lt;style&gt;</code>. Hoy subes solo <code>s7.html</code>.</p>
-</div>
-
-<div class="bloque bloque-actividad">
-  <p class="bloque-titulo">Tarea S7 · Mi página se mueve</p>
-  <p>Abre tu <code>s6.html</code> y tu <code>estilos.css</code> (si no están en este ordenador, descárgalos de tu entrega de la S6 en Classroom) e incorpora <strong>al menos una animación</strong>. Puedes elegir:</p>
-  <ul>
-    <li><strong>Mínimo común:</strong> una <strong>transición</strong> con <code>:hover</code> (un título o una imagen que cambie de color o tamaño al pasar el ratón).</li>
-    <li><strong>Extensión:</strong> una <strong>animación</strong> con <code>@keyframes</code> que se mueva sola.</li>
-  </ul>
-  <p><strong>Para la nota más alta:</strong> cambia al menos un valor del ejemplo (color, tamaño, duración o efecto): copiarlo tal cual cuenta menos. Y prepárate para decir qué <strong>formato</strong> de animación has usado y otro que podrías haber usado.</p>
-  <p>Esta tarea ya forma parte de tu <strong>página personal final</strong>. Guarda la página con el nombre <code>s7.html</code> y sube <strong>los dos archivos</strong>, <code>s7.html</code> y <code>estilos.css</code>, a la tarea <strong>«Web propia»</strong> de Classroom (no a la de las prácticas). Si tu CSS sigue dentro de <code>&lt;style&gt;</code>, sube solo <code>s7.html</code>.</p>
-  <p><strong>Nombres de los archivos:</strong> <code>s7.html</code> y <code>estilos.css</code></p>
+  <p>Parte de tu <code>s5.html</code>: descárgalo de tu entrega de la S5 en Moodle. Añade una clase y un id como en la S6 y pon tu animación dentro de tu <code>&lt;style&gt;</code>. Hoy subes solo <code>s7.html</code>. Las prácticas de la S6 no las pierdes: dímelo y te amplío el plazo para que subas <code>s6.html</code> y <code>estilos.css</code> a «Prácticas HTML y CSS».</p>
 </div>
 
 <div class="bloque bloque-formula">
   <p class="bloque-titulo">Al final de esta clase: cuestionario</p>
-  <p>Cuando subas <code>s7.html</code> y <code>estilos.css</code>, harás un <strong>cuestionario en Google Forms</strong> (unos 20 minutos, sin libro ni apuntes) sobre todo lo visto en la unidad: cómo funciona la web (navegador, servidor, tipos de servidor y partes de una URL), la estructura de una página (sus partes y su esqueleto), el atributo <code>alt</code> de las imágenes, los <strong>formatos</strong> y <strong>herramientas</strong> de animación de esta página y cómo encontrar fallos típicos en tu código.</p>
+  <p>Cuando subas <code>s7.html</code> y <code>estilos.css</code>, harás el <strong>«Cuestionario: la web y la animación»</strong> en Moodle (18 preguntas, 15 minutos, una sola vez, sin libro ni apuntes; lo verás cuando lo abra) sobre todo lo visto en la unidad: cómo funciona la web (navegador, servidor, tipos de servidor y partes de una URL), la estructura de una página (sus partes y su esqueleto), el atributo <code>alt</code> de las imágenes, los <strong>formatos</strong> y <strong>herramientas</strong> de animación de esta página y cómo encontrar fallos típicos en tu código.</p>
   <p>Cada acierto suma 1 punto y cada fallo resta 1/3: si no sabes una pregunta, déjala en blanco. Si no terminas tu animación antes, la acabas en la siguiente clase al montar tu página final.</p>
+</div>
+
+<div class="bloque bloque-actividad">
+  <p class="bloque-titulo">En casa, antes de la próxima clase</p>
+  <p>Piensa qué vas a contar en tu presentación (1–2 minutos): de qué trata tu página y por qué elegiste el tema, qué animación lleva y de qué formato es, otro formato que podrías haber usado, y qué te costó más y cómo lo resolviste. En la próxima clase montas la página, la entregas y la presentas.</p>
 </div>
 
 </div>
