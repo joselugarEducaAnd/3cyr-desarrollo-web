@@ -78,8 +78,8 @@
 <h2>Enlaces</h2>
 <p>Un enlace se hace con la etiqueta <code>&lt;a&gt;</code> y su atributo <code>href</code> (la dirección de destino; recuerda que un atributo es un dato extra que va dentro de la etiqueta de apertura). Para que se abra en una pestaña nueva y de forma segura, añade siempre <code>target="_blank" rel="noopener"</code>: <code>target="_blank"</code> abre el enlace en otra pestaña y <code>rel="noopener"</code> impide que esa página nueva pueda tocar la tuya. El texto que va entre <code>&lt;a&gt;</code> y <code>&lt;/a&gt;</code> es lo que se ve y se pulsa.</p>
 <div class="bloque bloque-resuelto">
-<pre><code>&lt;a href=&quot;https://es.wikipedia.org&quot;
-   target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Ir a la Wikipedia&lt;/a&gt;</code></pre>
+<pre><code>&lt;a href="https://es.wikipedia.org"
+   target="_blank" rel="noopener"&gt;Ir a la Wikipedia&lt;/a&gt;</code></pre>
 </div>
 
 <h2>Tablas</h2>
@@ -91,11 +91,12 @@
 &lt;/table&gt;</code></pre>
 <p><code>&lt;tr&gt;</code> es una fila, <code>&lt;th&gt;</code> una celda de cabecera (en negrita) y <code>&lt;td&gt;</code> una celda normal.</p>
 </div>
+<figure style="max-width:420px;margin:1em auto;"><img src="../content/resources/listas_enlace_tabla.png" alt="Lista con viñetas, marca 1; lista numerada, marca 2; enlace azul subrayado, marca 3, y tabla de dos filas sin líneas, marca 4" style="max-width:420px;width:100%;height:auto;display:block;margin:0 auto;"><figcaption style="font-size:0.9em;margin-top:0.4em;">Los ejemplos de arriba, en el navegador. 1: <code>&lt;ul&gt;</code>. 2: <code>&lt;ol&gt;</code>. 3: <code>&lt;a&gt;</code>. 4: <code>&lt;table&gt;</code>, que sale sin líneas: los bordes se ponen con CSS.</figcaption></figure>
 
 <h2>Insertar una imagen</h2>
 <p>Se usa la etiqueta <code>&lt;img&gt;</code>, que <strong>no se cierra</strong>. Tiene dos atributos importantes:</p>
 <div class="bloque bloque-resuelto">
-<pre><code>&lt;img src=&quot;https://.../foto.jpg&quot; alt=&quot;Un balón de baloncesto&quot; width=&quot;300&quot;&gt;</code></pre>
+<pre><code>&lt;img src="https://.../foto.jpg" alt="Un balón de baloncesto" width="300"&gt;</code></pre>
 <ul>
   <li><code>src="..."</code> → la <strong>dirección</strong> de la imagen (de dónde se coge). Para conseguirla: clic derecho sobre la imagen → <strong>«Copiar dirección de la imagen»</strong> y pégala entre las comillas. <strong>No descargues la foto</strong>: si la guardas en tu ordenador, yo la veré rota cuando abra tu página.</li>
   <li><code>alt="..."</code> → un <strong>texto que describe</strong> la imagen. Lo leen las personas con problemas de visión y aparece si la imagen no carga. Ponlo siempre.</li>
@@ -118,11 +119,11 @@
 <p>Debajo de la imagen (o al final de la página) escribe una línea con estos cuatro datos: <strong>título, autor, licencia y enlace</strong>.</p>
 <div class="bloque bloque-resuelto">
   <p class="bloque-titulo">Ejemplo de atribución (cópialo y adáptalo)</p>
-<pre><code>&lt;img src=&quot;https://.../gato.jpg&quot; alt=&quot;Un gato naranja&quot; width=&quot;300&quot;&gt;
+<pre><code>&lt;img src="https://.../gato.jpg" alt="Un gato naranja" width="300"&gt;
 &lt;p&gt;
   «Gato naranja» de Ana Pérez, licencia CC BY,
-  &lt;a href=&quot;https://openverse.org/...&quot;
-     target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ver original&lt;/a&gt;.
+  &lt;a href="https://openverse.org/..."
+     target="_blank" rel="noopener"&gt;ver original&lt;/a&gt;.
 &lt;/p&gt;</code></pre>
 </div>
 <div class="bloque bloque-nota">
